@@ -1,0 +1,370 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DIF Chicoloapan | Servicios</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f6f8;
+  color: #333;
+}
+
+header {
+  background: white;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 4px solid #7b244b;
+}
+
+.logo {
+  color: #7b244b;
+  font-size: 43px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+header p {
+  color: #555;
+  margin-top: 5px;
+}
+
+nav {
+  background: #702342;
+  padding: 15px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #f3d58b;
+}
+
+.portada {
+  background: linear-gradient(120deg, #702342, #a64d70);
+  color: white;
+  padding: 65px 20px;
+  text-align: center;
+}
+
+.portada h1 {
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+.portada p {
+  max-width: 650px;
+  margin: auto;
+  line-height: 1.6;
+}
+
+.boton {
+  display: inline-block;
+  background: #e9c879;
+  color: #442034;
+  padding: 12px 22px;
+  margin-top: 22px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.contenedor {
+  max-width: 1100px;
+  margin: auto;
+  padding: 45px 20px;
+}
+
+.titulo {
+  text-align: center;
+  color: #702342;
+  margin-bottom: 25px;
+  font-size: 27px;
+}
+
+.servicios {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.tarjeta {
+  background: white;
+  padding: 23px;
+  border-radius: 12px;
+  border: 1px solid #e5e5e5;
+  box-shadow: 0 3px 10px #0000000c;
+}
+
+.tarjeta .icono {
+  font-size: 35px;
+}
+
+.tarjeta h3 {
+  color: #702342;
+  margin: 12px 0;
+}
+
+.tarjeta p {
+  line-height: 1.5;
+  font-size: 14px;
+}
+
+.tarjeta a {
+  display: inline-block;
+  color: #8b3157;
+  margin-top: 15px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.detalle {
+  background: white;
+  margin: 18px 0;
+  padding: 25px;
+  border-left: 5px solid #8b3157;
+  border-radius: 8px;
+  line-height: 1.7;
+}
+
+.detalle h3 {
+  color: #702342;
+  margin-bottom: 8px;
+}
+
+.ubicacion {
+  background: #eee8ec;
+  padding: 40px 20px;
+}
+
+.contacto {
+  background: #702342;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+  line-height: 2;
+}
+
+.contacto a {
+  color: #f3d58b;
+}
+
+footer {
+  background: #42182d;
+  color: white;
+  padding: 18px;
+  text-align: center;
+  font-size: 13px;
+}
+
+@media(max-width:600px) {
+  nav a {
+    display: inline-block;
+    margin: 7px;
+  }
+
+  .portada h1 {
+    font-size: 27px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">DIF</div>
+  <h2>CHICOLOAPAN</h2>
+  <p>Sistema Municipal para el Desarrollo Integral de la Familia</p>
+</header>
+
+<nav>
+  <a href="#inicio">Inicio</a>
+  <a href="#servicios">Servicios</a>
+  <a href="#ubicacion">Ubicación</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<section class="portada" id="inicio">
+  <h1>Bienvenidos al DIF Chicoloapan</h1>
+  <p>
+    Conoce los servicios y áreas de atención que buscan
+    apoyar a las familias y mejorar el bienestar de
+    nuestra comunidad.
+  </p>
+  <a href="#servicios" class="boton">Conocer servicios</a>
+</section>
+
+<main class="contenedor" id="servicios">
+  <h2 class="titulo">Nuestros servicios</h2>
+
+  <div class="servicios">
+
+    <article class="tarjeta">
+      <div class="icono">⚖️</div>
+      <h3>Contraloría</h3>
+      <p>Información sobre transparencia, vigilancia y atención de asuntos administrativos.</p>
+      <a href="#contraloria">Más información →</a>
+    </article>
+
+    <article class="tarjeta">
+      <div class="icono">📄</div>
+      <h3>Asesoría jurídica</h3>
+      <p>Orientación y asistencia en asuntos jurídicos y familiares.</p>
+      <a href="#juridica">Más información →</a>
+    </article>
+
+    <article class="tarjeta">
+      <div class="icono">🥗</div>
+      <h3>Servicios nutricionales</h3>
+      <p>Orientación alimentaria y programas de nutrición familiar.</p>
+      <a href="#nutricion">Más información →</a>
+    </article>
+
+    <article class="tarjeta">
+      <div class="icono">🤝</div>
+      <h3>Procuración de fondos</h3>
+      <p>Apoyos y donaciones para personas que necesitan asistencia social.</p>
+      <a href="#fondos">Más información →</a>
+    </article>
+
+    <article class="tarjeta">
+      <div class="icono">🦷</div>
+      <h3>Servicio dental</h3>
+      <p>Atención y orientación para el cuidado de la salud bucal.</p>
+      <a href="#dentista">Más información →</a>
+    </article>
+
+    <article class="tarjeta">
+      <div class="icono">🩺</div>
+      <h3>Servicio médico</h3>
+      <p>Atención médica general y orientación para el cuidado de la salud.</p>
+      <a href="#medico">Más información →</a>
+    </article>
+
+    <article class="tarjeta">
+      <div class="icono">ℹ️</div>
+      <h3>Informes</h3>
+      <p>Consulta información general sobre los servicios y la atención.</p>
+      <a href="#informes">Más información →</a>
+    </article>
+
+    <article class="tarjeta">
+      <div class="icono">🕒</div>
+      <h3>Servicio social</h3>
+      <p>Información general sobre atención y horarios de servicio.</p>
+      <a href="#social">Más información →</a>
+    </article>
+
+  </div>
+</main>
+
+<section class="contenedor">
+  <h2 class="titulo">Información de cada área</h2>
+
+  <div class="detalle" id="contraloria">
+    <h3>Contraloría</h3>
+    <p>Área encargada de la vigilancia y el control interno de la institución, así como de promover la transparencia.</p>
+  </div>
+
+  <div class="detalle" id="juridica">
+    <h3>Asesoría jurídica</h3>
+    <p>Brinda orientación en asuntos jurídicos y familiares. Consulta directamente los requisitos y disponibilidad de atención.</p>
+  </div>
+
+  <div class="detalle" id="nutricion">
+    <h3>Servicios nutricionales</h3>
+    <p>Promueve la alimentación adecuada y participa en programas de nutrición familiar y alimentación escolar.</p>
+  </div>
+
+  <div class="detalle" id="fondos">
+    <h3>Procuración de fondos</h3>
+    <p>Gestiona apoyos y donaciones, como medicamentos y algunos aparatos funcionales, de acuerdo con la disponibilidad.</p>
+  </div>
+
+  <div class="detalle" id="dentista">
+    <h3>Servicio dental</h3>
+    <p>Ofrece servicios de odontología y orientación para mantener una buena salud bucal.</p>
+  </div>
+
+  <div class="detalle" id="medico">
+    <h3>Servicio médico</h3>
+    <p>El DIF informa que cuenta con servicios de salud municipal y atención médica general.</p>
+  </div>
+
+  <div class="detalle" id="informes">
+    <h3>Informes</h3>
+    <p>Para conocer los requisitos, costos de recuperación y disponibilidad de cada servicio, comunícate con el DIF.</p>
+  </div>
+
+  <div class="detalle" id="social">
+    <h3>Servicio social y horarios</h3>
+    <p>Consulta directamente con la institución los horarios, requisitos y áreas disponibles antes de acudir.</p>
+  </div>
+</section>
+
+<section class="ubicacion" id="ubicacion">
+  <div class="contenedor">
+    <h2 class="titulo">¿Dónde nos encontramos?</h2>
+
+    <h3>DIF Chicoloapan - Sede principal</h3>
+    <p>
+      Calle Mina No. 5, Cabecera Municipal,
+      Chicoloapan de Juárez, Estado de México.
+    </p>
+
+    <br>
+
+    <h3>¿Cómo llegar?</h3>
+    <p>
+      Puedes consultar la ubicación en el mapa y revisar
+      las indicaciones de llegada desde tu punto de partida.
+    </p>
+
+    <a class="boton"
+       href="https://www.google.com/maps/search/?api=1&query=DIF+Chicoloapan+Calle+Mina+5"
+       target="_blank">
+       Ver ubicación en Google Maps
+    </a>
+  </div>
+</section>
+
+<section class="contacto" id="contacto">
+  <h2>Contacto y redes sociales</h2>
+
+  <p>Teléfono: 55 5921 6827</p>
+  <p>Teléfono adicional: 55 5921 5712</p>
+
+  <p>
+    Página web:
+    <a href="https://difchicoloapan.gob.mx/" target="_blank">
+      DIF Chicoloapan
+    </a>
+  </p>
+
+  <p>Consulta los canales oficiales para conocer sus redes sociales.</p>
+</section>
+
+<footer>
+  <p>Proyecto escolar | Página informativa del DIF Chicoloapan</p>
+  <p>Diseño educativo no oficial</p>
+</footer>
+
+</body>
+</html>
